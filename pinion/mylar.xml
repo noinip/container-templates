@@ -49,5 +49,5 @@
   </Data>
   <WebUI>http://[IP]:[PORT:8090]/</WebUI>
   <Banner></Banner>
-  <Icon>http://i.imgur.com/F3mxSf5.png</Icon>
+  <Icon>https://raw.githubusercontent.com/noinip/container-templates/master/images/mylar-icon.png</Icon>
 </Container>
